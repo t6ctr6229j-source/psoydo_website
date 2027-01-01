@@ -36,7 +36,7 @@ const captures = [
   ['privacy-mobile', '/de/datenschutz', { width: 390, height: 844 }]
 ];
 
-for (const slug of ["ki-datenfreigabe", "insights", "ki-pseudonymisierung", "anonymisierung-vs-pseudonymisierung", "personenbezogene-daten-ki", "geschaeftsgeheimnisse-ki", "ki-on-premises-private-cloud", "ki-vertragsanalyse", "ki-support-tickets", "ki-log-analyse", "ki-finanzberichte", "ki-mitarbeiterfeedback", "ki-klinikverwaltung", "daten-fuer-chatgpt-anonymisieren", "pdf-anonymisieren-ki", "excel-daten-anonymisieren-ki"]) {
+for (const slug of ["ki-datenfreigabe", "insights", "ki-pseudonymisierung", "anonymisierung-vs-pseudonymisierung", "personenbezogene-daten-ki", "geschaeftsgeheimnisse-ki", "ki-on-premises-private-cloud", "ki-vertragsanalyse", "ki-support-tickets", "ki-log-analyse", "ki-finanzberichte", "ki-mitarbeiterfeedback", "ki-klinikverwaltung", "daten-fuer-chatgpt-anonymisieren", "pdf-anonymisieren-ki", "excel-daten-anonymisieren-ki", "word-kommentare-aenderungen-vor-ki-entfernen", "powerpoint-notizen-vor-ki-upload-entfernen", "lebenslauf-anonymisieren-ki", "besprechungsprotokoll-anonymisieren-ki", "rechnungen-fuer-ki-anonymisieren", "ausschreibungsunterlagen-anonymisieren-ki", "schadensmeldungen-fuer-ki-anonymisieren", "due-diligence-datenraum-ki", "pseudonyme-dokumentuebergreifend-konsistent", "pseudonymisierung-zuordnungstabelle-ki"]) {
   captures.push([slug + '-desktop', '/de/' + slug, {width:1440,height:900}]);
   captures.push([slug + '-mobile', '/de/' + slug, {width:390,height:844}]);
 }
