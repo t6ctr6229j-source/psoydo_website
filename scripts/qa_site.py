@@ -21,7 +21,7 @@ PUBLIC_HTML = [
     ROOT / "de" / "datenschutz.html",
 ]
 NOINDEX_HTML = PUBLIC_HTML[7:]
-INSIGHTS_HTML = [ROOT / "de" / (slug + ".html") for slug in ['insights', 'ki-pseudonymisierung', 'anonymisierung-vs-pseudonymisierung', 'personenbezogene-daten-ki', 'geschaeftsgeheimnisse-ki', 'ki-on-premises-private-cloud', 'ki-vertragsanalyse', 'ki-support-tickets', 'ki-log-analyse', 'ki-finanzberichte', 'ki-mitarbeiterfeedback', 'ki-klinikverwaltung', 'ki-datenfreigabe', 'daten-fuer-chatgpt-anonymisieren', 'pdf-anonymisieren-ki', 'excel-daten-anonymisieren-ki']]
+INSIGHTS_HTML = [ROOT / "de" / (slug + ".html") for slug in ['insights', 'ki-pseudonymisierung', 'anonymisierung-vs-pseudonymisierung', 'personenbezogene-daten-ki', 'geschaeftsgeheimnisse-ki', 'ki-on-premises-private-cloud', 'ki-vertragsanalyse', 'ki-support-tickets', 'ki-log-analyse', 'ki-finanzberichte', 'ki-mitarbeiterfeedback', 'ki-klinikverwaltung', 'ki-datenfreigabe', 'daten-fuer-chatgpt-anonymisieren', 'pdf-anonymisieren-ki', 'excel-daten-anonymisieren-ki', 'word-kommentare-aenderungen-vor-ki-entfernen', 'powerpoint-notizen-vor-ki-upload-entfernen', 'lebenslauf-anonymisieren-ki', 'besprechungsprotokoll-anonymisieren-ki', 'rechnungen-fuer-ki-anonymisieren', 'ausschreibungsunterlagen-anonymisieren-ki', 'schadensmeldungen-fuer-ki-anonymisieren', 'due-diligence-datenraum-ki', 'pseudonyme-dokumentuebergreifend-konsistent', 'pseudonymisierung-zuordnungstabelle-ki']]
 PUBLIC_HTML += INSIGHTS_HTML
 INDEXABLE_HTML = [page for page in PUBLIC_HTML if page not in NOINDEX_HTML]
 
